@@ -215,9 +215,12 @@
     "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "SOTI": {
-    "type": "css",
-    "url": "https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "soti",
+    "wdInstance": "wd3",
+    "sites": [
+      "SOTI-Next-Gen"
+    ]
   },
   "Ciena": {
     "type": "workday",
@@ -270,9 +273,12 @@
     ]
   },
   "Intel": {
-    "type": "css",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-US/external",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "intel",
+    "wdInstance": "wd1",
+    "sites": [
+      "external"
+    ]
   },
   "Thomson Reuters": {
     "type": "css",
