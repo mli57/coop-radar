@@ -362,9 +362,12 @@
     ]
   },
   "Wolters Kluwer": {
-    "type": "css",
-    "url": "https://wk.wd3.myworkdayjobs.com/en-US/External",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "wk",
+    "wdInstance": "wd3",
+    "sites": [
+      "External"
+    ]
   },
   "Element Fleet Management": {
     "type": "css",
