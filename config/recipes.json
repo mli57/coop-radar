@@ -386,9 +386,12 @@
     ]
   },
   "OLG": {
-    "type": "css",
-    "url": "https://olg.wd3.myworkdayjobs.com/en-US/Careers-Students",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "olg",
+    "wdInstance": "wd3",
+    "sites": [
+      "Careers-Students"
+    ]
   },
   "PETRONAS Canada": {
     "type": "workday",
