@@ -240,14 +240,20 @@
     "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Marvell": {
-    "type": "css",
-    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "marvell",
+    "wdInstance": "wd1",
+    "sites": [
+      "MarvellCareers"
+    ]
   },
   "Trimble": {
-    "type": "css",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "trimble",
+    "wdInstance": "wd1",
+    "sites": [
+      "TrimbleCareers"
+    ]
   },
   "Lumentum": {
     "type": "workday",
