@@ -1,17 +1,44 @@
 [
   {
     "company": "Semtech",
-    "title": "Test Engineering Intern",
-    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/TWN---Remote/Test-Engineering-Intern_REQ3730"
+    "title": "Quality Engineering Intern",
+    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Burlington-ON/Quality-Engineering-Intern_REQ3692",
+    "location": "CAN - Burlington, ON"
   },
   {
     "company": "Semtech",
-    "title": "Test Engineer Internship (University Placement Year 2027)",
-    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737"
+    "title": "Analog Design Intern",
+    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Ottawa-ON/Analog-Design-Intern_REQ3625",
+    "location": "CAN - Ottawa, ON"
   },
   {
     "company": "Semtech",
-    "title": "Product Engineer Internship (University Placement Year 2027)",
-    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/GBR---Bristol/Product-Engineer-Internship--University-Placement-Year-2027-_REQ3724"
+    "title": "Digital IC Design Engineering Intern",
+    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Ottawa-ON/Digital-IC-Design-Engineering-Intern_REQ3620",
+    "location": "CAN - Ottawa, ON"
+  },
+  {
+    "company": "Semtech",
+    "title": "Applications Engineering Intern",
+    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Burlington-ON/Applications-Engineering-Intern_REQ3616",
+    "location": "CAN - Burlington, ON"
+  },
+  {
+    "company": "Semtech",
+    "title": "Firmware Design Intern",
+    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Ottawa-ON/Firmware-Design-Intern_REQ3617",
+    "location": "CAN - Ottawa, ON"
+  },
+  {
+    "company": "Semtech",
+    "title": "IC Packaging Design Intern",
+    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Ottawa-ON/IC-Packaging-Design-Intern_REQ3619",
+    "location": "CAN - Ottawa, ON"
+  },
+  {
+    "company": "Semtech",
+    "title": "Validation Engineering Intern",
+    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Ottawa-ON/Validation-Engineering-Intern_REQ3618",
+    "location": "CAN - Ottawa, ON"
   }
 ]
