@@ -342,9 +342,12 @@
     ]
   },
   "Arlo": {
-    "type": "css",
-    "url": "https://arlo.wd12.myworkdayjobs.com/en-US/External_Careers",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "arlo",
+    "wdInstance": "wd12",
+    "sites": [
+      "External_Careers"
+    ]
   },
   "Wolters Kluwer": {
     "type": "css",
