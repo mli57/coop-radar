@@ -319,9 +319,12 @@
     "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Alberta Motor Association": {
-    "type": "css",
-    "url": "https://albertamotorassociation.wd3.myworkdayjobs.com/en-US/ama",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "albertamotorassociation",
+    "wdInstance": "wd3",
+    "sites": [
+      "ama"
+    ]
   },
   "Thales": {
     "type": "css",
