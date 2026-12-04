@@ -210,9 +210,12 @@
     "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Manulife": {
-    "type": "css",
-    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "manulife",
+    "wdInstance": "wd3",
+    "sites": [
+      "MFCJH_Jobs"
+    ]
   },
   "SOTI": {
     "type": "workday",
@@ -289,9 +292,12 @@
     "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "RTX": {
-    "type": "css",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "globalhr",
+    "wdInstance": "wd5",
+    "sites": [
+      "REC_RTX_Ext_Gateway"
+    ]
   },
   "Loblaw Companies": {
     "type": "css",
