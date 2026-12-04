@@ -271,12 +271,9 @@
     ]
   },
   "Lumentum": {
-    "type": "workday",
-    "tenant": "lumentum",
-    "wdInstance": "wd5",
-    "sites": [
-      "LITE"
-    ]
+    "type": "css",
+    "url": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Intel": {
     "type": "workday",
