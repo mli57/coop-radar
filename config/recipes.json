@@ -287,9 +287,12 @@
     ]
   },
   "Thomson Reuters": {
-    "type": "css",
-    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "thomsonreuters",
+    "wdInstance": "wd5",
+    "sites": [
+      "External_Career_Site"
+    ]
   },
   "RTX": {
     "type": "workday",
