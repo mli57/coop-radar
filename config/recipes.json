@@ -337,9 +337,12 @@
     "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Hitachi": {
-    "type": "css",
-    "url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "hitachi",
+    "wdInstance": "wd1",
+    "sites": [
+      "hitachi"
+    ]
   },
   "AtkinsRéalis": {
     "type": "css",
