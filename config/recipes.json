@@ -326,9 +326,12 @@
     "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "PSP Investments": {
-    "type": "css",
-    "url": "https://investpsp.wd3.myworkdayjobs.com/en-US/psp_careers",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "investpsp",
+    "wdInstance": "wd3",
+    "sites": [
+      "psp_careers"
+    ]
   },
   "Alberta Motor Association": {
     "type": "workday",
