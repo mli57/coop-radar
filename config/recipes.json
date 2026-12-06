@@ -190,12 +190,9 @@
     "token": "vercel"
   },
   "Aptiv": {
-    "type": "workday",
-    "tenant": "aptiv",
-    "wdInstance": "wd5",
-    "sites": [
-      "aptiv_careers"
-    ]
+    "type": "css",
+    "url": "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers",
+    "selector": "[data-automation-id=\"jobResults\"] > ul > li"
   },
   "CIBC": {
     "type": "css",
@@ -236,7 +233,7 @@
   "Semtech": {
     "type": "css",
     "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers",
-    "selector": "a[href*=\"/job/\"]"
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Altera": {
     "type": "workday",
