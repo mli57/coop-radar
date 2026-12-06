@@ -229,20 +229,14 @@
     ]
   },
   "Ciena": {
-    "type": "workday",
-    "tenant": "ciena",
-    "wdInstance": "wd5",
-    "sites": [
-      "Careers"
-    ]
+    "type": "css",
+    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Semtech": {
-    "type": "workday",
-    "tenant": "semtech",
-    "wdInstance": "wd1",
-    "sites": [
-      "SemtechCareers"
-    ]
+    "type": "css",
+    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers",
+    "selector": "a[href*=\"/job/\"]"
   },
   "Altera": {
     "type": "workday",
@@ -266,12 +260,9 @@
     ]
   },
   "Trimble": {
-    "type": "workday",
-    "tenant": "trimble",
-    "wdInstance": "wd1",
-    "sites": [
-      "TrimbleCareers"
-    ]
+    "type": "css",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Lumentum": {
     "type": "workday",
