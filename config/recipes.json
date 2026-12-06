@@ -210,12 +210,9 @@
     "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Manulife": {
-    "type": "workday",
-    "tenant": "manulife",
-    "wdInstance": "wd3",
-    "sites": [
-      "MFCJH_Jobs"
-    ]
+    "type": "css",
+    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "SOTI": {
     "type": "workday",
