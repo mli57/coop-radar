@@ -234,9 +234,12 @@
     ]
   },
   "Semtech": {
-    "type": "css",
-    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "semtech",
+    "wdInstance": "wd1",
+    "sites": [
+      "SemtechCareers"
+    ]
   },
   "Altera": {
     "type": "workday",
