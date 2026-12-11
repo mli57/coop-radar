@@ -2,6 +2,12 @@
   {
     "company": "Asana",
     "title": "Software Engineer Intern",
+    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+    "location": "Reykjavík"
+  },
+  {
+    "company": "Asana",
+    "title": "Software Engineer Intern",
     "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
     "location": "Warsaw"
   },
@@ -10,11 +16,5 @@
     "title": "Software Engineer Intern",
     "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
     "location": "Vancouver, BC"
-  },
-  {
-    "company": "Asana",
-    "title": "Software Engineer Intern",
-    "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
-    "location": "Reykjavík"
   }
 ]
