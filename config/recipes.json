@@ -250,9 +250,12 @@
     ]
   },
   "CAE": {
-    "type": "css",
-    "url": "https://cae.wd3.myworkdayjobs.com/en-US/career",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "cae",
+    "wdInstance": "wd3",
+    "sites": [
+      "career"
+    ]
   },
   "Marvell": {
     "type": "workday",
