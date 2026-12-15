@@ -1,6 +1,26 @@
 [
   {
     "company": "Bird Construction",
+    "title": "Student Proposal Coordinator",
+    "url": "https://bird.wd3.myworkdayjobs.com/en-US/BirdConstructionCareers/job/Mississauga-ON/Student-Proposal-Coordinator_JR-10036"
+  },
+  {
+    "company": "Bird Construction",
+    "title": "Student Design Coordinator",
+    "url": "https://bird.wd3.myworkdayjobs.com/en-US/BirdConstructionCareers/job/Mississauga-ON/Student-Design-Coordinator_JR-10031"
+  },
+  {
+    "company": "Bird Construction",
+    "title": "Student Project Coordinator",
+    "url": "https://bird.wd3.myworkdayjobs.com/en-US/BirdConstructionCareers/job/Mississauga-ON/Student-Project-Coordinator_JR-10027"
+  },
+  {
+    "company": "Bird Construction",
+    "title": "Student Estimator",
+    "url": "https://bird.wd3.myworkdayjobs.com/en-US/BirdConstructionCareers/job/Mississauga-ON/Student-Estimator_JR-10023"
+  },
+  {
+    "company": "Bird Construction",
     "title": "Student Project Coordinator",
     "url": "https://bird.wd3.myworkdayjobs.com/en-US/BirdConstructionCareers/job/Edmonton-AB/Student-Project-Coordinator_JR-10021"
   },
@@ -8,10 +28,5 @@
     "company": "Bird Construction",
     "title": "Student Estimator",
     "url": "https://bird.wd3.myworkdayjobs.com/en-US/BirdConstructionCareers/job/Edmonton-AB/Student-Estimator_JR-10026"
-  },
-  {
-    "company": "Bird Construction",
-    "title": "National Operations Services Student",
-    "url": "https://bird.wd3.myworkdayjobs.com/en-US/BirdConstructionCareers/job/Calgary-AB/National-Operations-Services-Student_JR-10016"
   }
 ]
