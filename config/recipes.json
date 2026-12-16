@@ -295,12 +295,9 @@
     "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "RTX": {
-    "type": "workday",
-    "tenant": "globalhr",
-    "wdInstance": "wd5",
-    "sites": [
-      "REC_RTX_Ext_Gateway"
-    ]
+    "type": "css",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Loblaw Companies": {
     "type": "css",
