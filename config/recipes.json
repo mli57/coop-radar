@@ -290,12 +290,9 @@
     ]
   },
   "Thomson Reuters": {
-    "type": "workday",
-    "tenant": "thomsonreuters",
-    "wdInstance": "wd5",
-    "sites": [
-      "External_Career_Site"
-    ]
+    "type": "css",
+    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "RTX": {
     "type": "workday",
@@ -329,12 +326,9 @@
     "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "PSP Investments": {
-    "type": "workday",
-    "tenant": "investpsp",
-    "wdInstance": "wd3",
-    "sites": [
-      "psp_careers"
-    ]
+    "type": "css",
+    "url": "https://investpsp.wd3.myworkdayjobs.com/en-US/psp_careers",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Alberta Motor Association": {
     "type": "workday",
