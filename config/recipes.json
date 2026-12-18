@@ -239,12 +239,9 @@
     ]
   },
   "Altera": {
-    "type": "workday",
-    "tenant": "altera",
-    "wdInstance": "wd1",
-    "sites": [
-      "altera"
-    ]
+    "type": "css",
+    "url": "https://altera.wd1.myworkdayjobs.com/en-US/altera",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "CAE": {
     "type": "workday",
