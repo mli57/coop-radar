@@ -242,12 +242,9 @@
     ]
   },
   "Altera": {
-    "type": "workday",
-    "tenant": "altera",
-    "wdInstance": "wd1",
-    "sites": [
-      "altera"
-    ]
+    "type": "css",
+    "url": "https://altera.wd1.myworkdayjobs.com/en-US/altera",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "CAE": {
     "type": "workday",
@@ -290,12 +287,9 @@
     ]
   },
   "Thomson Reuters": {
-    "type": "workday",
-    "tenant": "thomsonreuters",
-    "wdInstance": "wd5",
-    "sites": [
-      "External_Career_Site"
-    ]
+    "type": "css",
+    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "RTX": {
     "type": "workday",
