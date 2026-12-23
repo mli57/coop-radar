@@ -226,12 +226,9 @@
     ]
   },
   "Ciena": {
-    "type": "workday",
-    "tenant": "ciena",
-    "wdInstance": "wd5",
-    "sites": [
-      "Careers"
-    ]
+    "type": "css",
+    "url": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers",
+    "selector": "a[data-automation-id=\"jobTitle\"]"
   },
   "Semtech": {
     "type": "workday",
