@@ -190,9 +190,12 @@
     "token": "vercel"
   },
   "Aptiv": {
-    "type": "css",
-    "url": "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers",
-    "selector": "a[data-automation-id=\"jobTitle\"]"
+    "type": "workday",
+    "tenant": "aptiv",
+    "wdInstance": "wd5",
+    "sites": [
+      "aptiv_careers"
+    ]
   },
   "CIBC": {
     "type": "css",
